@@ -1,0 +1,86 @@
+.todo {
+ background-color: rgb(165, 96, 5);
+ width: 1024px;
+ height: auto;
+ margin: 0;
+ padding-top: 15px;
+}
+.contenedor{
+ background-color: aqua;
+ width: 1000px;
+ height: 200px;
+ margin: 0 auto;
+
+}
+.menu{
+ background-color: rgb(167, 221, 18);
+ width: 1000px;
+ height: 50px;
+ margin: 0 auto;
+
+
+}
+.lista{ 
+    list-style: none;
+    margin: 0 ;
+    padding: 0;
+    justify-content: center;
+    display: flex;
+}
+.lista li{
+    margin: 0px;
+}
+.lista li a{
+    display: block;
+    padding: 12px 50px;
+    color: blue;
+    text-decoration: none;
+
+}
+.lista li a:hover{
+    background-color: blue;
+    color: brown;
+
+}
+.lista li a:active{
+    background-color: aqua;
+    color: yellow;
+    
+}
+.bienvenida{
+ background-color: rgb(7, 22, 22);
+ width: 450px;
+ float: left;
+ margin-left: 13px;
+ margin: auto;
+ height: 400px;
+
+ 
+}
+.imformacion{
+ background-color: rgb(116, 9, 9);
+ width: 520px;
+ height: auto;
+ float: right;
+ margin-right:  12px;
+
+
+}
+.pie-pagina{
+ background-color: blue;
+ width: 1000px;
+ height: 75px;
+ clear: both;
+ margin: 0 auto;
+
+}
+.susti{
+    width: 200px;
+    height: 300px;
+    object-fit:fill ;
+
+}
+.cultura{
+ width: 500px;
+ height: 300px;
+}
